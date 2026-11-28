@@ -1,0 +1,18 @@
+{
+  "atualizadoEm": "28/11/2026 — comanda fotografada",
+  "dataComanda": "28/11/2026",
+  "totalInformadoComanda": 8359.54,
+  "totalProvisorioComanda": 8359.54,
+  "detalhamentoPendente": true,
+  "conciliacaoPendente": true,
+  "observacao": "Total manuscrito da comanda. Valores individuais de leitura incerta e despesas ainda não conciliadas; registrar uma única vez o fechamento, sem duplicar PDV, granel ou entregas.",
+  "movimentos": [
+    {
+      "data": "28/11/2026",
+      "tipo": "Comanda",
+      "descricao": "Fechamento diário — total manuscrito",
+      "valor": 8359.54,
+      "conferencia": "Total legível na comanda; detalhamento dos meios de pagamento a conciliar."
+    }
+  ]
+}
