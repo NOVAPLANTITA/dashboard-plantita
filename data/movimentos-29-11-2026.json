@@ -1,0 +1,68 @@
+{
+  "atualizadoEm": "30/11/2026 — comanda fotografada de 29/11",
+  "dataComanda": "29/11/2026",
+  "totalInformadoComanda": 7505.72,
+  "totalLancamentos": 7505.72,
+  "diferencaConferencia": 0,
+  "detalhamentoPendente": false,
+  "conciliacaoPendente": false,
+  "observacao": "Soma dos valores visíveis confere com o total manuscrito. Nomes dos PIX não transcritos por legibilidade.",
+  "movimentos": [
+    {
+      "data": "29/11/2026",
+      "tipo": "Dinheiro",
+      "descricao": "DINHEIRO",
+      "valor": 1000,
+      "conferencia": "Leitura visual da comanda"
+    },
+    {
+      "data": "29/11/2026",
+      "tipo": "Getnet",
+      "descricao": "GETNET 1",
+      "valor": 91,
+      "conferencia": "Leitura visual da comanda"
+    },
+    {
+      "data": "29/11/2026",
+      "tipo": "Getnet",
+      "descricao": "GETNET 2",
+      "valor": 924,
+      "conferencia": "Leitura visual da comanda"
+    },
+    {
+      "data": "29/11/2026",
+      "tipo": "Cielo",
+      "descricao": "CIELO",
+      "valor": 360,
+      "conferencia": "Leitura visual da comanda"
+    },
+    {
+      "data": "29/11/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "MERCADO PAGO",
+      "valor": 4846.72,
+      "conferencia": "Leitura visual da comanda"
+    },
+    {
+      "data": "29/11/2026",
+      "tipo": "PIX",
+      "descricao": "PIX 1",
+      "valor": 125,
+      "conferencia": "Leitura visual da comanda"
+    },
+    {
+      "data": "29/11/2026",
+      "tipo": "PIX",
+      "descricao": "PIX 2",
+      "valor": 110,
+      "conferencia": "Leitura visual da comanda"
+    },
+    {
+      "data": "29/11/2026",
+      "tipo": "PIX",
+      "descricao": "PIX 3",
+      "valor": 49,
+      "conferencia": "Leitura visual da comanda"
+    }
+  ]
+}
