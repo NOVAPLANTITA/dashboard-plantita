@@ -1,16 +1,16 @@
 {
   "ok": true,
   "schema": 1,
-  "asOf": "2026-11-26",
+  "asOf": "2026-12-01",
   "cutoff": "2026-11-04",
   "meses": [
     {
       "mes": "2026-11",
       "rotulo": "Novembro 2026",
       "primeiraData": "2026-11-02",
-      "ultimaData": "2026-11-26",
-      "valor": 27584.85,
-      "bipagens": 1275,
+      "ultimaData": "2026-11-30",
+      "valor": 33625.87,
+      "bipagens": 1562,
       "dias": [
         {
           "data": "2026-11-02",
@@ -129,8 +129,43 @@
         },
         {
           "data": "2026-11-26",
-          "valor": 582.24,
-          "bipagens": 29
+          "valor": 1042.89,
+          "bipagens": 57
+        },
+        {
+          "data": "2026-11-27",
+          "valor": 1318.31,
+          "bipagens": 62
+        },
+        {
+          "data": "2026-11-28",
+          "valor": 1519.15,
+          "bipagens": 72
+        },
+        {
+          "data": "2026-11-29",
+          "valor": 1259.54,
+          "bipagens": 58
+        },
+        {
+          "data": "2026-11-30",
+          "valor": 1483.37,
+          "bipagens": 67
+        }
+      ]
+    },
+    {
+      "mes": "2026-12",
+      "rotulo": "Dezembro 2026",
+      "primeiraData": "2026-12-01",
+      "ultimaData": "2026-12-01",
+      "valor": 1117.46,
+      "bipagens": 52,
+      "dias": [
+        {
+          "data": "2026-12-01",
+          "valor": 1117.46,
+          "bipagens": 52
         }
       ]
     }
