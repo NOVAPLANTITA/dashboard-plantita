@@ -1,0 +1,70 @@
+{
+  "atualizadoEm": "02/12/2026 — comanda fotografada",
+  "dataComanda": "02/12/2026",
+  "totalInformadoComanda": 8603.79,
+  "totalConfirmadoComanda": 8603.79,
+  "totalLancamentos": 8603.79,
+  "diferencaConferencia": 0,
+  "detalhamentoPendente": false,
+  "conciliacaoPendente": false,
+  "totalTodasAnotacoes": 8603.79,
+  "observacao": "Soma das oito anotações coincide com o fechamento manuscrito. Café em Outros, sem dedução automática conforme método anterior. PIX sem nomes pessoais. Não duplicar PDV, granel ou entregas. Conferência aritmética da foto, não conciliação bancária.",
+  "movimentos": [
+    {
+      "data": "02/12/2026",
+      "tipo": "Dinheiro",
+      "descricao": "Dinheiro",
+      "valor": 1550,
+      "conferencia": "Leitura visual da comanda fotografada; soma conferida."
+    },
+    {
+      "data": "02/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 1",
+      "valor": 974.3,
+      "conferencia": "Leitura visual da comanda fotografada; soma conferida."
+    },
+    {
+      "data": "02/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 2",
+      "valor": 770.2,
+      "conferencia": "Leitura visual da comanda fotografada; soma conferida."
+    },
+    {
+      "data": "02/12/2026",
+      "tipo": "Cielo",
+      "descricao": "Cielo",
+      "valor": 979.9,
+      "conferencia": "Leitura visual da comanda fotografada; soma conferida."
+    },
+    {
+      "data": "02/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Mercado Pago",
+      "valor": 4110,
+      "conferencia": "Leitura visual da comanda fotografada; soma conferida."
+    },
+    {
+      "data": "02/12/2026",
+      "tipo": "Outros",
+      "descricao": "Café",
+      "valor": 17.39,
+      "conferencia": "Leitura visual da comanda fotografada; soma conferida."
+    },
+    {
+      "data": "02/12/2026",
+      "tipo": "PIX",
+      "descricao": "PIX 1",
+      "valor": 160,
+      "conferencia": "Leitura visual da comanda fotografada; soma conferida."
+    },
+    {
+      "data": "02/12/2026",
+      "tipo": "PIX",
+      "descricao": "PIX 2",
+      "valor": 42,
+      "conferencia": "Leitura visual da comanda fotografada; soma conferida."
+    }
+  ]
+}
