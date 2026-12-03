@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "03/12/2026 — dez comandas de 13 e 14/11; uma sem data atribuída provisoriamente a 13/11.",
+  "atualizadoEm": "03/12/2026 — quinze comandas de 13 e 14/11; duas sem data atribuídas provisoriamente a 13/11.",
   "comandas": [
     {
       "data": "14/11/2026",
@@ -140,6 +140,76 @@
       "prazo": "",
       "conferencia": "Variante com leitura aproximada.",
       "origemFoto": "1000359015.jpg"
+    },
+    {
+      "data": "13/11/2026",
+      "cliente": "Viviane",
+      "telefone": "",
+      "endereco": "Casa Garcia",
+      "descricao": "1 Magnus 15 kg (R$ 100,00)",
+      "valorProduto": 100,
+      "taxaEntrega": 0,
+      "total": 100,
+      "pagamento": "Cartão",
+      "prazo": "Após 14:00",
+      "conferencia": "Taxa não discriminada.",
+      "origemFoto": "1000359014.jpg"
+    },
+    {
+      "data": "13/11/2026",
+      "cliente": "Chico",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 Golden R/G 20 kg (R$ 226,00); 2 shampoo Sanol (R$ 56,00); produto com descrição manuscrita a conferir (R$ 90,00); 2 pedra cloro (R$ 25,00)",
+      "valorProduto": 397,
+      "taxaEntrega": 0,
+      "total": 397,
+      "pagamento": "Marcado",
+      "prazo": "",
+      "conferencia": "Terceiro produto e quantidade rasurados; valor de R$ 90,00 compatível com total. Variante da Golden e descrição dos demais itens a conferir. Taxa não discriminada.",
+      "origemFoto": "1000359013.jpg"
+    },
+    {
+      "data": "13/11/2026",
+      "cliente": "Chico",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 milho 25 kg (R$ 60,00); 1 crescimento 5 kg (R$ 25,00); 2 kg Premier R/P (R$ 36,00)",
+      "valorProduto": 121,
+      "taxaEntrega": 0,
+      "total": 121,
+      "pagamento": "Marcado",
+      "prazo": "",
+      "conferencia": "Comanda distinta da outra venda do Chico. Taxa não discriminada.",
+      "origemFoto": "1000359012.jpg"
+    },
+    {
+      "data": "13/11/2026",
+      "cliente": "Dona Ana",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "3 kg Magnus (R$ 27,00); 3 kg mistura para gato (R$ 60,00); 5 sachês Origens (R$ 12,60); 1 produto 2 kg (nome a conferir, R$ 100,00); 5 bifinhos (R$ 40,00); 5 linguiças (R$ 40,00). Desconto R$ 14,60.",
+      "valorProduto": 265,
+      "taxaEntrega": 0,
+      "total": 265,
+      "pagamento": "Cartão",
+      "prazo": "",
+      "conferencia": "Subtotal R$ 279,60, total final manuscrito R$ 265,00; desconto de R$ 14,60. Quarto produto e variante do bifinho a conferir. Taxa não discriminada.",
+      "origemFoto": "1000359011.jpg"
+    },
+    {
+      "data": "13/11/2026",
+      "cliente": "Leda",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "2 Rock (leitura aproximada, R$ 130,00); 5 kg Misty (R$ 40,00)",
+      "valorProduto": 170,
+      "taxaEntrega": 8,
+      "total": 178,
+      "pagamento": "Pago",
+      "prazo": "",
+      "conferencia": "Comanda sem data; atribuída provisoriamente a 13/11/2026 pela sequência. Nome do primeiro produto a conferir; meio de pagamento não indicado.",
+      "origemFoto": "1000359010.jpg"
     }
   ]
 }
