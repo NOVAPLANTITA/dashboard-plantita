@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "03/12/2026 — dez comandas de 16/11; divergência de R$ 1,00 na comanda Vanda sinalizada.",
+  "atualizadoEm": "03/12/2026 — 14 comandas de 16/11; quatro novas de R$ 1.071,00; foto repetida da Caroline desconsiderada. Data da Cristina a conferir.",
   "comandas": [
     {
       "data": "16/11/2026",
@@ -140,6 +140,62 @@
       "prazo": "",
       "conferencia": "Troco para R$ 200,00. Nome e variante/peso a conferir.",
       "origemFoto": "1000359048.jpg"
+    },
+    {
+      "data": "16/11/2026",
+      "cliente": "Fátima/Natara (leitura aproximada)",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 Golden não castrados carne (R$ 165,00); 1 Golden não castrados frango (R$ 165,00); 1 Golden não castrados salmão (R$ 175,00); 1 caixa sachês Whiskas carne (R$ 60,00); 1 caixa sachês Whiskas cordeiro (R$ 60,00); 10 sachês de brinde",
+      "valorProduto": 625,
+      "taxaEntrega": 0,
+      "total": 625,
+      "pagamento": "Pago",
+      "prazo": "",
+      "conferencia": "PG anotado, meio de pagamento não informado. Pesos não indicados. Brindes sem valor; taxa não discriminada. Venda distinta da comanda Bio Sensitive de R$ 260,00.",
+      "origemFoto": "1000359046.jpg"
+    },
+    {
+      "data": "16/11/2026",
+      "cliente": "Dr. Gasparino (leitura aproximada)",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 crescimento 25 kg (R$ 100,00); 1 quirera grossa 5 kg (R$ 25,00)",
+      "valorProduto": 125,
+      "taxaEntrega": 0,
+      "total": 125,
+      "pagamento": "Marcado",
+      "prazo": "",
+      "conferencia": "Nome do cliente parcialmente rasurado; taxa não discriminada.",
+      "origemFoto": "1000359045.jpg"
+    },
+    {
+      "data": "16/11/2026",
+      "cliente": "Cristina (leitura aproximada)",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "Dog Chow (R$ 180,00); Sempre Verde (R$ 16,00)",
+      "valorProduto": 196,
+      "taxaEntrega": 5,
+      "total": 201,
+      "pagamento": "A conferir",
+      "prazo": "",
+      "conferencia": "Anotação de cartão riscada; pagamento não confirmado. Data interpretada como 16/11 pela sequência e grafia, a conferir; quantidades não informadas.",
+      "origemFoto": "1000359044.jpg"
+    },
+    {
+      "data": "16/11/2026",
+      "cliente": "Célio Souza",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 Premier Urinary (R$ 115,00)",
+      "valorProduto": 115,
+      "taxaEntrega": 5,
+      "total": 120,
+      "pagamento": "Pago",
+      "prazo": "",
+      "conferencia": "PG anotado, meio de pagamento não indicado; peso não informado.",
+      "origemFoto": "1000359043.jpg"
     }
   ]
 }
