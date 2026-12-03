@@ -1,0 +1,75 @@
+{
+  "atualizadoEm": "03/12/2026 — cinco comandas de 15/11, total R$ 784,00; uma com total calculado.",
+  "comandas": [
+    {
+      "data": "15/11/2026",
+      "cliente": "Não informado",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 Special Dog (R$ 100,00)",
+      "valorProduto": 100,
+      "taxaEntrega": 7,
+      "total": 107,
+      "pagamento": "A conferir",
+      "prazo": "",
+      "conferencia": "Total geral em branco; calculado pela soma de R$ 100,00 e R$ 7,00. Anotação de pagamento pouco legível. Endereço manuscrito não transcrito.",
+      "origemFoto": "1000359041.jpg"
+    },
+    {
+      "data": "15/11/2026",
+      "cliente": "Vanessa",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 Fórmula Natural Life filhote R/P (peso a conferir, R$ 275,00)",
+      "valorProduto": 275,
+      "taxaEntrega": 0,
+      "total": 275,
+      "pagamento": "Pix",
+      "prazo": "",
+      "conferencia": "Variante e peso a conferir; taxa não discriminada.",
+      "origemFoto": "1000359040.jpg"
+    },
+    {
+      "data": "15/11/2026",
+      "cliente": "Simone",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 Magnus 15 kg (R$ 100,00)",
+      "valorProduto": 100,
+      "taxaEntrega": 0,
+      "total": 100,
+      "pagamento": "Marcado",
+      "prazo": "",
+      "conferencia": "Anotação de deixar na mecânica; complemento a conferir. Taxa não discriminada.",
+      "origemFoto": "1000359039.jpg"
+    },
+    {
+      "data": "15/11/2026",
+      "cliente": "Marineide",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 Origens gato castrado frango (R$ 165,00)",
+      "valorProduto": 165,
+      "taxaEntrega": 5,
+      "total": 170,
+      "pagamento": "Cartão",
+      "prazo": "",
+      "conferencia": "Peso não indicado.",
+      "origemFoto": "1000359038.jpg"
+    },
+    {
+      "data": "15/11/2026",
+      "cliente": "Edmalva (leitura aproximada)",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "4 areia (R$ 24,00); 2 kg Golden (R$ 30,00); 2 petiscos (R$ 10,00); 1 kg pastel (descrição a conferir, R$ 16,00); 1 kg Golden (R$ 20,00); 1 kg (produto a conferir, R$ 8,00); papagaio (R$ 10,00); 3 itens (descrição a conferir, R$ 9,00)",
+      "valorProduto": 127,
+      "taxaEntrega": 5,
+      "total": 132,
+      "pagamento": "Pix",
+      "prazo": "",
+      "conferencia": "Nome e alguns produtos com leitura aproximada; valores conferem com o total.",
+      "origemFoto": "1000359037.jpg"
+    }
+  ]
+}
