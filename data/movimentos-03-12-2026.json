@@ -1,0 +1,133 @@
+{
+  "atualizadoEm": "03/12/2026 — comanda fotografada",
+  "dataComanda": "03/12/2026",
+  "totalInformadoComanda": 12047,
+  "totalProvisorioComanda": 12047,
+  "totalLancamentos": 12250.79,
+  "diferencaConferencia": 203.79,
+  "detalhamentoPendente": false,
+  "conciliacaoPendente": true,
+  "totalTodasAnotacoes": 12250.79,
+  "observacao": "Total manuscrito preservado como provisório. Soma visual das linhas R$ 12.250,79; leitura e classificação de despesas a conferir. Outros mantidos sem dedução automática conforme método anterior. PIX sem nomes pessoais. Não duplicar PDV, granel ou entregas.",
+  "movimentos": [
+    {
+      "data": "03/12/2026",
+      "tipo": "Dinheiro",
+      "descricao": "Dinheiro",
+      "valor": 1000,
+      "conferencia": "Leitura visual da comanda; conciliação pendente."
+    },
+    {
+      "data": "03/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 1",
+      "valor": 415,
+      "conferencia": "Leitura visual da comanda; conciliação pendente."
+    },
+    {
+      "data": "03/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 2",
+      "valor": 486,
+      "conferencia": "Leitura visual da comanda; conciliação pendente."
+    },
+    {
+      "data": "03/12/2026",
+      "tipo": "Cielo",
+      "descricao": "Cielo",
+      "valor": 1013.7,
+      "conferencia": "Leitura visual da comanda; conciliação pendente."
+    },
+    {
+      "data": "03/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Mercado Pago",
+      "valor": 3897.4,
+      "conferencia": "Leitura visual da comanda; conciliação pendente."
+    },
+    {
+      "data": "03/12/2026",
+      "tipo": "Outros",
+      "descricao": "Café",
+      "valor": 27.9,
+      "conferencia": "Leitura visual da comanda; conciliação pendente."
+    },
+    {
+      "data": "03/12/2026",
+      "tipo": "PIX",
+      "descricao": "PIX 1",
+      "valor": 461,
+      "conferencia": "Leitura visual da comanda; conciliação pendente."
+    },
+    {
+      "data": "03/12/2026",
+      "tipo": "PIX",
+      "descricao": "PIX 2",
+      "valor": 490,
+      "conferencia": "Leitura visual da comanda; conciliação pendente."
+    },
+    {
+      "data": "03/12/2026",
+      "tipo": "PIX",
+      "descricao": "PIX 3",
+      "valor": 73,
+      "conferencia": "Leitura visual da comanda; conciliação pendente."
+    },
+    {
+      "data": "03/12/2026",
+      "tipo": "PIX",
+      "descricao": "PIX 4",
+      "valor": 80,
+      "conferencia": "Leitura visual da comanda; conciliação pendente."
+    },
+    {
+      "data": "03/12/2026",
+      "tipo": "PIX",
+      "descricao": "PIX 5",
+      "valor": 2115.99,
+      "conferencia": "Leitura visual da comanda; conciliação pendente."
+    },
+    {
+      "data": "03/12/2026",
+      "tipo": "PIX",
+      "descricao": "PIX 6",
+      "valor": 325,
+      "conferencia": "Leitura visual da comanda; conciliação pendente."
+    },
+    {
+      "data": "03/12/2026",
+      "tipo": "PIX",
+      "descricao": "PIX 7",
+      "valor": 25,
+      "conferencia": "Leitura visual da comanda; conciliação pendente."
+    },
+    {
+      "data": "03/12/2026",
+      "tipo": "Outros",
+      "descricao": "Peixe (leitura a conferir)",
+      "valor": 302,
+      "conferencia": "Leitura visual da comanda; conciliação pendente."
+    },
+    {
+      "data": "03/12/2026",
+      "tipo": "Outros",
+      "descricao": "Papel higiênico",
+      "valor": 20,
+      "conferencia": "Leitura visual da comanda; conciliação pendente."
+    },
+    {
+      "data": "03/12/2026",
+      "tipo": "Cielo",
+      "descricao": "Débito Cielo",
+      "valor": 2.8,
+      "conferencia": "Leitura visual da comanda; conciliação pendente."
+    },
+    {
+      "data": "03/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Crédito Mercado Pago",
+      "valor": 1516,
+      "conferencia": "Leitura visual da comanda; conciliação pendente."
+    }
+  ]
+}
