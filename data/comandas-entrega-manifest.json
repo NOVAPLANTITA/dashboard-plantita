@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "03/12/2026 — 14 comandas de novembro recuperadas (R$ 2.741,80); três datas a conferir, incluindo uma ausente.",
+  "atualizadoEm": "03/12/2026 — dez novas comandas de 13 e 14/11 (R$ 1.512,00); uma sem data atribuída provisoriamente a 13/11.",
   "descricao": "Índice único para dashboard, comandas e rações por marca. Acrescentar novas fontes aqui junto dos novos registros; páginas não precisam de alteração mensal.",
   "fontes": [
     "data/comandas-entrega.json",
@@ -65,6 +65,7 @@
     "data/comandas-entrega-20261109.json",
     "data/comandas-entrega-20261110.json",
     "data/comandas-entrega-20261111.json",
+    "data/comandas-entrega-20261113.json",
     "data/comandas-entrega-20261124.json",
     "data/comandas-entrega-20261125.json",
     "data/comandas-entrega-20261126.json"
