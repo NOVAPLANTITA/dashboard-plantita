@@ -1,0 +1,33 @@
+{
+  "atualizadoEm": "03/12/2026 — duas comandas de 18/11, total R$ 191,00; campos incertos sinalizados.",
+  "comandas": [
+    {
+      "data": "18/11/2026",
+      "cliente": "Denys",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 Prediderm 20 mg (R$ 60,00)",
+      "valorProduto": 60,
+      "taxaEntrega": 8,
+      "total": 68,
+      "pagamento": "Pago",
+      "prazo": "",
+      "conferencia": "PG anotado, meio de pagamento não informado.",
+      "origemFoto": "1000359081.jpg"
+    },
+    {
+      "data": "18/11/2026",
+      "cliente": "Yat (leitura aproximada)",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 Chips 15 kg (R$ 105,00); 1 Talfon (R$ 6,00; nome a conferir); 1 Butox (R$ 7,00)",
+      "valorProduto": 118,
+      "taxaEntrega": 5,
+      "total": 123,
+      "pagamento": "Cartão",
+      "prazo": "",
+      "conferencia": "Nome do cliente e segundo produto com leitura aproximada.",
+      "origemFoto": "1000359080.jpg"
+    }
+  ]
+}
