@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "03/12/2026 — dez comandas de novembro recebidas; duas datas manuscritas a conferir.",
+  "atualizadoEm": "03/12/2026 — 14 comandas de novembro recuperadas (R$ 2.741,80); duas datas manuscritas e uma data ausente a conferir.",
   "comandas": [
     {
       "data": "11/11/2026",
@@ -140,6 +140,62 @@
       "prazo": "",
       "conferencia": "Quantidades não especificadas. Taxa não discriminada.",
       "origemFoto": "1000358988.jpg"
+    },
+    {
+      "data": "11/11/2026",
+      "cliente": "Nome a conferir (Marmes, leitura aproximada)",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "20 sachês Whiskas (R$ 60,00)",
+      "valorProduto": 60,
+      "taxaEntrega": 0,
+      "total": 60,
+      "pagamento": "Pix",
+      "prazo": "",
+      "conferencia": "Nome e endereço manuscritos pouco legíveis; taxa não discriminada.",
+      "origemFoto": "1000358987.jpg"
+    },
+    {
+      "data": "11/11/2026",
+      "cliente": "José",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "2 milho (R$ 200,00); ração crescimento (R$ 150,00; complemento do nome a conferir)",
+      "valorProduto": 350,
+      "taxaEntrega": 0,
+      "total": 350,
+      "pagamento": "Dinheiro",
+      "prazo": "",
+      "conferencia": "Endereço e complemento da descrição pouco legíveis. Taxa não discriminada.",
+      "origemFoto": "1000358986.jpg"
+    },
+    {
+      "data": "11/11/2026",
+      "cliente": "Multitemer (leitura aproximada)",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "Magnus (R$ 105,00)",
+      "valorProduto": 105,
+      "taxaEntrega": 0,
+      "total": 105,
+      "pagamento": "Marcado",
+      "prazo": "",
+      "conferencia": "Comanda sem data; atribuída provisoriamente a 11/11/2026 pela sequência do lote. Nome e quantidade a conferir; taxa não discriminada.",
+      "origemFoto": "1000358985.jpg"
+    },
+    {
+      "data": "11/11/2026",
+      "cliente": "Ana Martins (leitura aproximada)",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "Special (R$ 100,00); milho (R$ 14,00)",
+      "valorProduto": 114,
+      "taxaEntrega": 0,
+      "total": 114,
+      "pagamento": "A conferir",
+      "prazo": "",
+      "conferencia": "Anotação de cartão riscada; forma de pagamento não confirmada. Quantidades e variante não informadas; taxa não discriminada.",
+      "origemFoto": "1000358984.jpg"
     }
   ]
 }
