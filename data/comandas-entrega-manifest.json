@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "03/12/2026 — dez novas comandas de 16/11 (R$ 1.302,00); divergência de R$ 1,00 na comanda Vanda sinalizada.",
+  "atualizadoEm": "03/12/2026 — 14 comandas de 16/11 (R$ 2.373,00), incluindo quatro novas de R$ 1.071,00; uma duplicidade evitada, data da Cristina e divergência da Vanda a conferir.",
   "descricao": "Índice único para dashboard, comandas e rações por marca. Acrescentar novas fontes aqui junto dos novos registros; páginas não precisam de alteração mensal.",
   "fontes": [
     "data/comandas-entrega.json",
