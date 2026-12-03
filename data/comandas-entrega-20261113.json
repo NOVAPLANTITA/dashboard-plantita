@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "03/12/2026 — quinze comandas de 13 e 14/11; duas sem data atribuídas provisoriamente a 13/11.",
+  "atualizadoEm": "03/12/2026 — 23 comandas de 13 e 14/11; oito novas de 14/11 (R$ 1.275,00), duas fotos repetidas desconsideradas.",
   "comandas": [
     {
       "data": "14/11/2026",
@@ -210,6 +210,118 @@
       "prazo": "",
       "conferencia": "Comanda sem data; atribuída provisoriamente a 13/11/2026 pela sequência. Nome do primeiro produto a conferir; meio de pagamento não indicado.",
       "origemFoto": "1000359010.jpg"
+    },
+    {
+      "data": "14/11/2026",
+      "cliente": "Rita",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 tapete Sanol 30 un. (R$ 97,00); 1 Top Dog 10 kg (R$ 85,00)",
+      "valorProduto": 182,
+      "taxaEntrega": 5,
+      "total": 187,
+      "pagamento": "Cartão",
+      "prazo": "",
+      "conferencia": "Variante do tapete a conferir.",
+      "origemFoto": "1000359035.jpg"
+    },
+    {
+      "data": "14/11/2026",
+      "cliente": "Ilda (leitura aproximada)",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 kg Magnus filhote gato (R$ 14,00); Golden castrados (R$ 50,00); Golden não castrados (R$ 10,00)",
+      "valorProduto": 74,
+      "taxaEntrega": 0,
+      "total": 74,
+      "pagamento": "Dinheiro",
+      "prazo": "",
+      "conferencia": "Troco para R$ 100,00. Variante e quantidade dos itens Golden a conferir; taxa não discriminada.",
+      "origemFoto": "1000359034.jpg"
+    },
+    {
+      "data": "14/11/2026",
+      "cliente": "Débora",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 milho 50 kg (R$ 90,00); 1 Black 15 kg (R$ 75,00; nome a conferir); 1 spray prata (R$ 33,00)",
+      "valorProduto": 198,
+      "taxaEntrega": 10,
+      "total": 208,
+      "pagamento": "Cartão",
+      "prazo": "",
+      "conferencia": "Nome da segunda ração e volume do spray a conferir.",
+      "origemFoto": "1000359033.jpg"
+    },
+    {
+      "data": "14/11/2026",
+      "cliente": "Bernardo (leitura aproximada)",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 Origens castrados carne 10 kg (R$ 165,00); 1 Classic 20 kg (R$ 66,00)",
+      "valorProduto": 231,
+      "taxaEntrega": 0,
+      "total": 231,
+      "pagamento": "Pix",
+      "prazo": "",
+      "conferencia": "Deixar no quintal. Foto 1000359030.jpg é repetição desta comanda. Taxa não discriminada.",
+      "origemFoto": "1000359032.jpg"
+    },
+    {
+      "data": "14/11/2026",
+      "cliente": "Luciana",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 ração (descrição manuscrita a conferir, 15 kg, R$ 105,00)",
+      "valorProduto": 105,
+      "taxaEntrega": 10,
+      "total": 115,
+      "pagamento": "Pix",
+      "prazo": "",
+      "conferencia": "Nome comercial pouco legível; anotação final da viela.",
+      "origemFoto": "1000359031.jpg"
+    },
+    {
+      "data": "14/11/2026",
+      "cliente": "Gisele",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "Premier (R$ 250,00)",
+      "valorProduto": 250,
+      "taxaEntrega": 0,
+      "total": 250,
+      "pagamento": "A conferir",
+      "prazo": "",
+      "conferencia": "Anotação de pagamento riscada; quantidade e variante não informadas. Taxa não discriminada.",
+      "origemFoto": "1000359029.jpg"
+    },
+    {
+      "data": "14/11/2026",
+      "cliente": "Eliana (leitura aproximada)",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 milho 50 kg (R$ 90,00); 2 kg adubo 10-10-10 (R$ 20,00)",
+      "valorProduto": 110,
+      "taxaEntrega": 0,
+      "total": 110,
+      "pagamento": "Cartão",
+      "prazo": "",
+      "conferencia": "Nome do cliente a conferir; taxa não discriminada.",
+      "origemFoto": "1000359028.jpg"
+    },
+    {
+      "data": "14/11/2026",
+      "cliente": "Rodrigo",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 Special Dog 15 kg (R$ 100,00)",
+      "valorProduto": 100,
+      "taxaEntrega": 0,
+      "total": 100,
+      "pagamento": "Pix",
+      "prazo": "",
+      "conferencia": "Anotação de estacionamento; taxa não discriminada.",
+      "origemFoto": "1000359027.jpg"
     }
   ]
 }
