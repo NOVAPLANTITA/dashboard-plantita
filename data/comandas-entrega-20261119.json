@@ -1,0 +1,19 @@
+{
+  "atualizadoEm": "04/12/2026 — uma comanda de 19/11, R$ 93,00; modalidade a conferir.",
+  "comandas": [
+    {
+      "data": "19/11/2026",
+      "cliente": "Jefferson (leitura aproximada)",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "2 sacolas (conteúdo não discriminado)",
+      "valorProduto": 93,
+      "taxaEntrega": 0,
+      "total": 93,
+      "pagamento": "Pago",
+      "prazo": "",
+      "conferencia": "Anotação aparenta indicar retirada; modalidade a confirmar. Sem taxa discriminada.",
+      "origemFoto": "1000359223.jpg"
+    }
+  ]
+}
