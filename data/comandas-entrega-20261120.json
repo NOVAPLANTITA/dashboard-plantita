@@ -1,0 +1,61 @@
+{
+  "atualizadoEm": "04/12/2026 — quatro comandas de 20/11, R$ 456,00.",
+  "comandas": [
+    {
+      "data": "20/11/2026",
+      "cliente": "Caio",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 Prediderm 20 mg",
+      "valorProduto": 60,
+      "taxaEntrega": 0,
+      "total": 60,
+      "pagamento": "Pix",
+      "prazo": "",
+      "conferencia": "Sem taxa discriminada.",
+      "origemFoto": "1000359235.jpg"
+    },
+    {
+      "data": "20/11/2026",
+      "cliente": "Germana (leitura aproximada)",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 Magnus 15 kg — R$ 100,00",
+      "valorProduto": 100,
+      "taxaEntrega": 5,
+      "total": 105,
+      "pagamento": "Cartão",
+      "prazo": "",
+      "conferencia": "Nome manuscrito aproximado.",
+      "origemFoto": "1000359236.jpg"
+    },
+    {
+      "data": "20/11/2026",
+      "cliente": "D. Gile (leitura aproximada)",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 Golden R/G frango 20 kg (variedade a conferir)",
+      "valorProduto": 226,
+      "taxaEntrega": 0,
+      "total": 226,
+      "pagamento": "Marcado",
+      "prazo": "",
+      "conferencia": "Nome e variedade com leitura aproximada; sem taxa discriminada.",
+      "origemFoto": "1000359237.jpg"
+    },
+    {
+      "data": "20/11/2026",
+      "cliente": "Cliente a conferir",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 pacote Golden gato Seleção Natural (peso a conferir) — R$ 37,00; 1 pacote de arroz — R$ 21,00",
+      "valorProduto": 58,
+      "taxaEntrega": 7,
+      "total": 65,
+      "pagamento": "Pix",
+      "prazo": "",
+      "conferencia": "Foto desfocada; nome, descrição e peso a confirmar; valores lidos como 37 + 21 + 7 = 65.",
+      "origemFoto": "1000359239.jpg"
+    }
+  ]
+}
