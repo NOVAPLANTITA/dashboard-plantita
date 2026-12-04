@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "04/12/2026 — uma comanda de 19/11, R$ 93,00; modalidade a conferir.",
+  "atualizadoEm": "04/12/2026 — 7 novas comandas de 19/11/2026, R$ 1740, sem duplicar registros.",
   "comandas": [
     {
       "data": "19/11/2026",
@@ -14,6 +14,104 @@
       "prazo": "",
       "conferencia": "Anotação aparenta indicar retirada; modalidade a confirmar. Sem taxa discriminada.",
       "origemFoto": "1000359223.jpg"
+    },
+    {
+      "data": "19/11/2026",
+      "cliente": "D. Maria Isabel",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 Magnus Todo Dia 15 kg (R$ 100,00); 2 kg de ração mais barata (descrição aproximada)",
+      "valorProduto": 110,
+      "taxaEntrega": 0,
+      "total": 110,
+      "pagamento": "Cartão",
+      "prazo": "",
+      "conferencia": "Total geral R$ 110,00; segundo item sem valor separado; sem taxa discriminada.",
+      "origemFoto": "1000359224.jpg"
+    },
+    {
+      "data": "19/11/2026",
+      "cliente": "Cris (leitura aproximada)",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 Golden Special 20 kg",
+      "valorProduto": 210,
+      "taxaEntrega": 0,
+      "total": 210,
+      "pagamento": "Cartão",
+      "prazo": "",
+      "conferencia": "Nome e valor manuscritos; leitura R$ 210,00; sem taxa discriminada.",
+      "origemFoto": "1000359226.jpg"
+    },
+    {
+      "data": "19/11/2026",
+      "cliente": "Sérgio da Dado (leitura aproximada)",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "3 Ringer com lactato — R$ 84,00; 3 Dexacort 50 ml — R$ 195,00; 3 Enterex (nome a conferir) — R$ 75,00; 2 Dipirona sódica — R$ 60,00; 3 Gaviz 10 mg — R$ 105,00; 3 iodo Riodine — R$ 60,00; 3 Vetaglos — R$ 255,00; 1 Alantol — R$ 85,00",
+      "valorProduto": 919,
+      "taxaEntrega": 0,
+      "total": 919,
+      "pagamento": "A conferir",
+      "prazo": "",
+      "conferencia": "Total geral e soma dos itens R$ 919,00; anotação adicional R$ 800,00 sem explicação (possível desconto ou pagamento parcial); confirmar valor efetivamente recebido e nome do cliente.",
+      "origemFoto": "1000359227.jpg"
+    },
+    {
+      "data": "19/11/2026",
+      "cliente": "Suzi",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 Gatan 10 kg (nome a conferir) — R$ 86,00",
+      "valorProduto": 86,
+      "taxaEntrega": 5,
+      "total": 91,
+      "pagamento": "Dinheiro",
+      "prazo": "",
+      "conferencia": "Troco para R$ 100,00 anotado; nome da ração aproximado.",
+      "origemFoto": "1000359228.jpg"
+    },
+    {
+      "data": "19/11/2026",
+      "cliente": "Cidinha",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 GranPlus frango 15 kg (variedade/peso a conferir) — R$ 163,00; 1 areia para gato — R$ 5,00",
+      "valorProduto": 168,
+      "taxaEntrega": 5,
+      "total": 173,
+      "pagamento": "Dinheiro/Pix",
+      "prazo": "",
+      "conferencia": "Anotados dinheiro/Pix e sem necessidade de troco; confirmar modalidade e descrição da ração.",
+      "origemFoto": "1000359229.jpg"
+    },
+    {
+      "data": "19/11/2026",
+      "cliente": "Sandra",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 Revolution (apresentação a conferir) — R$ 85,00; 10 sachês Pedigree filhote carne — R$ 30,00",
+      "valorProduto": 115,
+      "taxaEntrega": 0,
+      "total": 115,
+      "pagamento": "Cartão",
+      "prazo": "",
+      "conferencia": "Apresentação do Revolution não confirmada; sem taxa discriminada.",
+      "origemFoto": "1000359230.jpg"
+    },
+    {
+      "data": "19/11/2026",
+      "cliente": "Lyana (leitura aproximada)",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 Special Dog 15 kg — R$ 100,00; 1 shampoo 5 em 1 — R$ 17,00",
+      "valorProduto": 117,
+      "taxaEntrega": 5,
+      "total": 122,
+      "pagamento": "Dinheiro",
+      "prazo": "",
+      "conferencia": "Nome do cliente aproximado.",
+      "origemFoto": "1000359231.jpg"
     }
   ]
 }
