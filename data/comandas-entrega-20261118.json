@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "03/12/2026 — duas comandas de 18/11, total R$ 191,00; campos incertos sinalizados.",
+  "atualizadoEm": "04/12/2026 — quatro novas comandas de 18/11, R$ 597,00; duas anteriores preservadas.",
   "comandas": [
     {
       "data": "18/11/2026",
@@ -28,6 +28,62 @@
       "prazo": "",
       "conferencia": "Nome do cliente e segundo produto com leitura aproximada.",
       "origemFoto": "1000359080.jpg"
+    },
+    {
+      "data": "18/11/2026",
+      "cliente": "D. Hortência (leitura aproximada)",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "Golden (variedade e quantidade a conferir), 10 kg — R$ 184,00; milho 10 kg — R$ 28,00",
+      "valorProduto": 212,
+      "taxaEntrega": 0,
+      "total": 212,
+      "pagamento": "Marcado",
+      "prazo": "",
+      "conferencia": "Anotação de pagamento e variedade da ração com leitura aproximada; sem taxa discriminada.",
+      "origemFoto": "1000359220.jpg"
+    },
+    {
+      "data": "18/11/2026",
+      "cliente": "Alex (leitura aproximada)",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 Special Dog 15 kg",
+      "valorProduto": 100,
+      "taxaEntrega": 0,
+      "total": 100,
+      "pagamento": "Pix",
+      "prazo": "",
+      "conferencia": "Nome e descrição com leitura aproximada; sem taxa discriminada.",
+      "origemFoto": "1000359219.jpg"
+    },
+    {
+      "data": "18/11/2026",
+      "cliente": "Dona Moema (leitura aproximada)",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "Golden, sabores frango e carne anotados; 3 valores de R$ 60,00",
+      "valorProduto": 180,
+      "taxaEntrega": 0,
+      "total": 180,
+      "pagamento": "Não informado",
+      "prazo": "",
+      "conferencia": "Peso e distribuição por sabor não confirmados; Moema aparece na linha de endereço; sem taxa discriminada.",
+      "origemFoto": "1000359218.jpg"
+    },
+    {
+      "data": "18/11/2026",
+      "cliente": "Henrique (leitura aproximada)",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "Special Dog — R$ 100,00",
+      "valorProduto": 100,
+      "taxaEntrega": 5,
+      "total": 105,
+      "pagamento": "Não informado",
+      "prazo": "",
+      "conferencia": "Anotação de cartão riscada; confirmar meio de pagamento; peso não informado.",
+      "origemFoto": "1000359217.jpg"
     }
   ]
 }
