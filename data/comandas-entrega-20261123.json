@@ -1,0 +1,89 @@
+{
+  "atualizadoEm": "04/12/2026 — seis comandas de 23/11, R$ 784,00.",
+  "comandas": [
+    {
+      "data": "23/11/2026",
+      "cliente": "Doralice",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 Origens carne castrados — R$ 170,00",
+      "valorProduto": 170,
+      "taxaEntrega": 5,
+      "total": 175,
+      "pagamento": "Pago",
+      "prazo": "",
+      "conferencia": "PG anotado; meio de pagamento e peso não informados.",
+      "origemFoto": "1000359269.jpg"
+    },
+    {
+      "data": "23/11/2026",
+      "cliente": "Cris",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 Golden castrados frango",
+      "valorProduto": 178,
+      "taxaEntrega": 0,
+      "total": 178,
+      "pagamento": "Pago",
+      "prazo": "",
+      "conferencia": "PG anotado; meio de pagamento e peso não informados; sem taxa discriminada.",
+      "origemFoto": "1000359268.jpg"
+    },
+    {
+      "data": "23/11/2026",
+      "cliente": "Jake",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 Gatan (nome a conferir) — R$ 86,00",
+      "valorProduto": 86,
+      "taxaEntrega": 5,
+      "total": 91,
+      "pagamento": "Pago",
+      "prazo": "",
+      "conferencia": "Nome do produto manuscrito aproximado; PG anotado, meio de pagamento não informado.",
+      "origemFoto": "1000359263.jpg"
+    },
+    {
+      "data": "23/11/2026",
+      "cliente": "Jane",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "2 porções de 5 kg de ração crescimento — R$ 50,00; 1 porção de 2 kg de ração crescimento — R$ 10,00",
+      "valorProduto": 60,
+      "taxaEntrega": 0,
+      "total": 60,
+      "pagamento": "Pix",
+      "prazo": "",
+      "conferencia": "Peso da segunda porção com rasura, leitura aproximada; sem taxa discriminada.",
+      "origemFoto": "1000359264.jpg"
+    },
+    {
+      "data": "23/11/2026",
+      "cliente": "Vanessa",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 Golden frango não castrados — R$ 165,00",
+      "valorProduto": 165,
+      "taxaEntrega": 10,
+      "total": 175,
+      "pagamento": "Pix",
+      "prazo": "",
+      "conferencia": "Peso não informado.",
+      "origemFoto": "1000359265.jpg"
+    },
+    {
+      "data": "23/11/2026",
+      "cliente": "Rosalia",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 Special Dog — R$ 100,00",
+      "valorProduto": 100,
+      "taxaEntrega": 5,
+      "total": 105,
+      "pagamento": "Pix",
+      "prazo": "",
+      "conferencia": "Peso e variedade não informados.",
+      "origemFoto": "1000359266.jpg"
+    }
+  ]
+}
