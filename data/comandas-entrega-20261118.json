@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "04/12/2026 — quatro novas comandas de 18/11, R$ 597,00; duas anteriores preservadas.",
+  "atualizadoEm": "04/12/2026 — 1 novas comandas de 18/11/2026, R$ 183, sem duplicar registros.",
   "comandas": [
     {
       "data": "18/11/2026",
@@ -84,6 +84,20 @@
       "prazo": "",
       "conferencia": "Anotação de cartão riscada; confirmar meio de pagamento; peso não informado.",
       "origemFoto": "1000359217.jpg"
+    },
+    {
+      "data": "18/11/2026",
+      "cliente": "Angélica",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 Golden Frango R/G — R$ 178,00",
+      "valorProduto": 178,
+      "taxaEntrega": 5,
+      "total": 183,
+      "pagamento": "Cartão",
+      "prazo": "",
+      "conferencia": "R$ 5,00 adicionais interpretados como taxa de entrega; peso não informado.",
+      "origemFoto": "1000359225.jpg"
     }
   ]
 }
