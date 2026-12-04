@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "04/12/2026 — cinco novas comandas de 18 e 19/11, R$ 690,00; duas duplicadas (R$ 191,00) não relançadas.",
+  "atualizadoEm": "04/12/2026 — segundo lote: oito novas comandas de 18 e 19/11, R$ 1.923,00; duplicata de R$ 93,00 não relançada; divergência de R$ 800,00 anotada para conferência.",
   "descricao": "Índice único para dashboard, comandas e rações por marca. Acrescentar novas fontes aqui junto dos novos registros; páginas não precisam de alteração mensal.",
   "fontes": [
     "data/comandas-entrega.json",
