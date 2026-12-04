@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "03/12/2026 — duas novas comandas de 18/11 (R$ 191,00); campos manuscritos incertos sinalizados.",
+  "atualizadoEm": "04/12/2026 — cinco novas comandas de 18 e 19/11, R$ 690,00; duas duplicadas (R$ 191,00) não relançadas.",
   "descricao": "Índice único para dashboard, comandas e rações por marca. Acrescentar novas fontes aqui junto dos novos registros; páginas não precisam de alteração mensal.",
   "fontes": [
     "data/comandas-entrega.json",
@@ -70,6 +70,7 @@
     "data/comandas-entrega-20261116.json",
     "data/comandas-entrega-20261117.json",
     "data/comandas-entrega-20261118.json",
+    "data/comandas-entrega-20261119.json",
     "data/comandas-entrega-20261124.json",
     "data/comandas-entrega-20261125.json",
     "data/comandas-entrega-20261126.json"
