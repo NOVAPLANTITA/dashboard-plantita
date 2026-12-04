@@ -1,0 +1,98 @@
+{
+  "atualizadoEm": "04/12/2026 — comanda fotografada",
+  "dataComanda": "04/12/2026",
+  "totalInformadoComanda": 11667,
+  "totalProvisorioComanda": 11667,
+  "totalLancamentos": 11668.57,
+  "diferencaConferencia": 1.57,
+  "detalhamentoPendente": false,
+  "conciliacaoPendente": true,
+  "totalTodasAnotacoes": 11668.57,
+  "observacao": "Total manuscrito preservado. Soma visual estimada das linhas R$ 11.668,57, considerando dinheiro R$ 1.700,00 e café positivo; rasuras, leitura e classificação do café a conferir. PIX sem nomes pessoais. Não duplicar PDV, granel ou entregas.",
+  "movimentos": [
+    {
+      "data": "04/12/2026",
+      "tipo": "Dinheiro",
+      "descricao": "Dinheiro",
+      "valor": 1700,
+      "conferencia": "Leitura visual estimada da comanda; conciliação pendente."
+    },
+    {
+      "data": "04/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 1",
+      "valor": 1334,
+      "conferencia": "Leitura visual estimada da comanda; conciliação pendente."
+    },
+    {
+      "data": "04/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 2",
+      "valor": 715,
+      "conferencia": "Leitura visual estimada da comanda; conciliação pendente."
+    },
+    {
+      "data": "04/12/2026",
+      "tipo": "Cielo",
+      "descricao": "Cielo",
+      "valor": 40,
+      "conferencia": "Leitura visual estimada da comanda; conciliação pendente."
+    },
+    {
+      "data": "04/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Mercado Pago",
+      "valor": 5292.67,
+      "conferencia": "Leitura visual estimada da comanda; conciliação pendente."
+    },
+    {
+      "data": "04/12/2026",
+      "tipo": "Outros",
+      "descricao": "Café",
+      "valor": 29.9,
+      "conferencia": "Leitura visual estimada da comanda; conciliação pendente."
+    },
+    {
+      "data": "04/12/2026",
+      "tipo": "PIX",
+      "descricao": "PIX 1",
+      "valor": 100,
+      "conferencia": "Leitura visual estimada da comanda; conciliação pendente."
+    },
+    {
+      "data": "04/12/2026",
+      "tipo": "PIX",
+      "descricao": "PIX 2",
+      "valor": 91,
+      "conferencia": "Leitura visual estimada da comanda; conciliação pendente."
+    },
+    {
+      "data": "04/12/2026",
+      "tipo": "PIX",
+      "descricao": "PIX 3",
+      "valor": 265,
+      "conferencia": "Leitura visual estimada da comanda; conciliação pendente."
+    },
+    {
+      "data": "04/12/2026",
+      "tipo": "PIX",
+      "descricao": "PIX 4",
+      "valor": 2016,
+      "conferencia": "Leitura visual estimada da comanda; conciliação pendente."
+    },
+    {
+      "data": "04/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Débito Mercado Pago 1",
+      "valor": 55,
+      "conferencia": "Leitura visual estimada da comanda; conciliação pendente."
+    },
+    {
+      "data": "04/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Débito Mercado Pago 2",
+      "valor": 30,
+      "conferencia": "Leitura visual estimada da comanda; conciliação pendente."
+    }
+  ]
+}
