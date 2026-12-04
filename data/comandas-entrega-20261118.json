@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "04/12/2026 — 1 novas comandas de 18/11/2026, R$ 183, sem duplicar registros.",
+  "atualizadoEm": "04/12/2026 — acrescentada comanda de Maria, R$ 194,00, com ressalva sobre item riscado e data.",
   "comandas": [
     {
       "data": "18/11/2026",
@@ -98,6 +98,20 @@
       "prazo": "",
       "conferencia": "R$ 5,00 adicionais interpretados como taxa de entrega; peso não informado.",
       "origemFoto": "1000359225.jpg"
+    },
+    {
+      "data": "18/11/2026",
+      "cliente": "Maria",
+      "telefone": "",
+      "endereco": "",
+      "descricao": "1 Golden salmão castrados — R$ 184,00; mistura pássaro — R$ 10,00 (item riscado)",
+      "valorProduto": 194,
+      "taxaEntrega": 0,
+      "total": 194,
+      "pagamento": "Pago",
+      "prazo": "",
+      "conferencia": "Data lida como 18/11 (confirmar); segundo item riscado, mas total geral escrito R$ 194,00. Mantido total geral, confirmar se houve cobrança de R$ 10,00.",
+      "origemFoto": "1000359238.jpg"
     }
   ]
 }
