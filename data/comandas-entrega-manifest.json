@@ -1,5 +1,5 @@
 {
-  "atualizadoEm": "04/12/2026 — nove novas comandas de 21/11, R$ 1.467,00; foto duplicada de R$ 262,00 descartada.",
+  "atualizadoEm": "04/12/2026 — segundo lote de 21/11: dez novas comandas, R$ 1.143,60; acumulado do dia R$ 2.610,60.",
   "descricao": "Índice único para dashboard, comandas e rações por marca. Acrescentar novas fontes aqui junto dos novos registros; páginas não precisam de alteração mensal.",
   "fontes": [
     "data/comandas-entrega.json",
