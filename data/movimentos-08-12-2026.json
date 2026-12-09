@@ -1,0 +1,18 @@
+{
+  "atualizadoEm": "09/12/2026 — comanda de 08/12",
+  "dataComanda": "08/12/2026",
+  "totalInformadoComanda": 9130,
+  "totalProvisorioComanda": 9130,
+  "detalhamentoPendente": true,
+  "conciliacaoPendente": true,
+  "observacao": "Total manuscrito de R$ 9.130,00 na comanda 1000362588.jpg. Detalhamento dos meios de pagamento e classificação das demais anotações a conferir; não duplicar PDV, granel ou entregas.",
+  "movimentos": [
+    {
+      "data": "08/12/2026",
+      "tipo": "Comanda",
+      "descricao": "Fechamento informado — comanda diária",
+      "valor": 9130,
+      "conferencia": "Total manuscrito informado; conciliação pendente."
+    }
+  ]
+}
