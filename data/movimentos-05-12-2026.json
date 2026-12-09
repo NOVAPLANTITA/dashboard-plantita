@@ -1,18 +1,112 @@
 {
-  "atualizadoEm": "09/12/2026 — recuperação de comanda",
+  "atualizadoEm": "09/12/2026 — recuperação do detalhamento da fotografia",
   "dataComanda": "05/12/2026",
   "totalInformadoComanda": 14751,
   "totalProvisorioComanda": 14751,
-  "detalhamentoPendente": true,
+  "detalhamentoPendente": false,
   "conciliacaoPendente": true,
-  "observacao": "Total manuscrito informado na comanda 1000359655.jpg, recuperado do histórico de acompanhamento. Não representa conciliação dos meios de pagamento; não duplicar PDV, granel ou entregas.",
+  "observacao": "Total manuscrito informado na comanda 1000359655.jpg, recuperado do histórico de acompanhamento. Não representa conciliação dos meios de pagamento; não duplicar PDV, granel ou entregas. Lançamentos individuais transcritos visualmente; valores marcados como estimados, traços e classificação/sinal de despesas devem ser conferidos. Retiradas explicitamente anotadas separadas. Total manuscrito mantido, sem lançamento artificial de ajuste. PIX sem nomes pessoais.",
   "movimentos": [
     {
       "data": "05/12/2026",
-      "tipo": "Comanda",
-      "descricao": "Fechamento informado — comanda diária",
-      "valor": 14751,
-      "conferencia": "Total informado; detalhamento e conciliação pendentes."
+      "tipo": "Dinheiro",
+      "descricao": "Dinheiro — traço na comanda, valor não informado",
+      "valor": null,
+      "conferencia": "Traço na comanda; valor não informado."
+    },
+    {
+      "data": "05/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 1",
+      "valor": 4228,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "05/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 2",
+      "valor": 1877.2,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "05/12/2026",
+      "tipo": "Cielo",
+      "descricao": "Cielo",
+      "valor": 609,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "05/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Mercado Pago",
+      "valor": 5768.73,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "05/12/2026",
+      "tipo": "Outros",
+      "descricao": "Café (classificação a conferir)",
+      "valor": 30.9,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "05/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 1 — leitura estimada",
+      "valor": 316.3,
+      "conferencia": "Leitura estimada — confirmar na comanda."
+    },
+    {
+      "data": "05/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 2",
+      "valor": 204,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "05/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 3",
+      "valor": 93,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "05/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 4 — leitura estimada",
+      "valor": 186,
+      "conferencia": "Leitura estimada — confirmar na comanda."
+    },
+    {
+      "data": "05/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 5",
+      "valor": 110,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "05/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 6 — leitura estimada",
+      "valor": 50,
+      "conferencia": "Leitura estimada — confirmar na comanda."
+    },
+    {
+      "data": "05/12/2026",
+      "tipo": "Retiradas",
+      "descricao": "Retirada 1",
+      "valor": 1000,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "05/12/2026",
+      "tipo": "Retiradas",
+      "descricao": "Retirada 2",
+      "valor": 320,
+      "conferencia": "Transcrição visual; conciliação pendente."
     }
-  ]
+  ],
+  "totalLancamentos": 13473.13,
+  "totalTodasAnotacoes": 14793.13,
+  "diferencaConferencia": -1277.87
 }
