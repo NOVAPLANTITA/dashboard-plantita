@@ -1,0 +1,18 @@
+{
+  "atualizadoEm": "09/12/2026 — recuperação de comanda",
+  "dataComanda": "07/12/2026",
+  "totalInformadoComanda": 10014,
+  "totalProvisorioComanda": 10014,
+  "detalhamentoPendente": true,
+  "conciliacaoPendente": true,
+  "observacao": "Total manuscrito informado na comanda 1000362532.jpg (correção de 09/12), recuperado do histórico de acompanhamento. Substitui R$ 10.499,00. Não representa conciliação dos meios de pagamento; não duplicar PDV, granel ou entregas.",
+  "movimentos": [
+    {
+      "data": "07/12/2026",
+      "tipo": "Comanda",
+      "descricao": "Fechamento informado — comanda diária",
+      "valor": 10014,
+      "conferencia": "Total informado; detalhamento e conciliação pendentes."
+    }
+  ]
+}
