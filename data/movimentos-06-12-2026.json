@@ -1,0 +1,18 @@
+{
+  "atualizadoEm": "09/12/2026 — recuperação de comanda",
+  "dataComanda": "06/12/2026",
+  "totalInformadoComanda": 7326,
+  "totalProvisorioComanda": 7326,
+  "detalhamentoPendente": true,
+  "conciliacaoPendente": true,
+  "observacao": "Total manuscrito informado na comanda 1000359788.jpg, recuperado do histórico de acompanhamento. Não representa conciliação dos meios de pagamento; não duplicar PDV, granel ou entregas.",
+  "movimentos": [
+    {
+      "data": "06/12/2026",
+      "tipo": "Comanda",
+      "descricao": "Fechamento informado — comanda diária",
+      "valor": 7326,
+      "conferencia": "Total informado; detalhamento e conciliação pendentes."
+    }
+  ]
+}
