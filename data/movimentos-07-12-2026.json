@@ -1,18 +1,126 @@
 {
-  "atualizadoEm": "09/12/2026 — recuperação de comanda",
+  "atualizadoEm": "09/12/2026 — recuperação do detalhamento da fotografia",
   "dataComanda": "07/12/2026",
   "totalInformadoComanda": 10014,
   "totalProvisorioComanda": 10014,
-  "detalhamentoPendente": true,
+  "detalhamentoPendente": false,
   "conciliacaoPendente": true,
-  "observacao": "Total manuscrito informado na comanda 1000362532.jpg (correção de 09/12), recuperado do histórico de acompanhamento. Substitui R$ 10.499,00. Não representa conciliação dos meios de pagamento; não duplicar PDV, granel ou entregas.",
+  "observacao": "Total manuscrito informado na comanda 1000362532.jpg (correção de 09/12), recuperado do histórico de acompanhamento. Substitui R$ 10.499,00. Não representa conciliação dos meios de pagamento; não duplicar PDV, granel ou entregas. Lançamentos individuais transcritos visualmente; valores marcados como estimados, traços e classificação/sinal de despesas devem ser conferidos. Retiradas explicitamente anotadas separadas. Total manuscrito mantido, sem lançamento artificial de ajuste. PIX sem nomes pessoais.",
   "movimentos": [
     {
       "data": "07/12/2026",
-      "tipo": "Comanda",
-      "descricao": "Fechamento informado — comanda diária",
-      "valor": 10014,
-      "conferencia": "Total informado; detalhamento e conciliação pendentes."
+      "tipo": "Dinheiro",
+      "descricao": "Dinheiro",
+      "valor": 2400,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "07/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 1",
+      "valor": 1228,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "07/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 2",
+      "valor": 740.9,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "07/12/2026",
+      "tipo": "Cielo",
+      "descricao": "Cielo",
+      "valor": 344,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "07/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Mercado Pago",
+      "valor": 4208.9,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "07/12/2026",
+      "tipo": "Outros",
+      "descricao": "Café (classificação a conferir)",
+      "valor": 30.9,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "07/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 1",
+      "valor": 148,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "07/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 2",
+      "valor": 105,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "07/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 3",
+      "valor": 69,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "07/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 4",
+      "valor": 72,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "07/12/2026",
+      "tipo": "Outros",
+      "descricao": "Leitura máquina cupom (classificação a conferir)",
+      "valor": 155,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "07/12/2026",
+      "tipo": "Outros",
+      "descricao": "Bomba (classificação a conferir)",
+      "valor": 300,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "07/12/2026",
+      "tipo": "Outros",
+      "descricao": "Diária (classificação a conferir)",
+      "valor": 130,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "07/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Débito 1",
+      "valor": 20,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "07/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Crédito",
+      "valor": 45,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "07/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Débito 2",
+      "valor": 20,
+      "conferencia": "Transcrição visual; conciliação pendente."
     }
-  ]
+  ],
+  "totalLancamentos": 10016.7,
+  "totalTodasAnotacoes": 10016.7,
+  "diferencaConferencia": 2.7
 }
