@@ -1,0 +1,128 @@
+{
+  "atualizadoEm": "09/12/2026",
+  "dataComanda": "09/12/2026",
+  "dataManuscrita": "09/10/2026",
+  "dataPendente": true,
+  "totalInformadoComanda": 8585,
+  "totalProvisorioComanda": 8585,
+  "detalhamentoPendente": false,
+  "conciliacaoPendente": true,
+  "observacao": "Foto 1000362773.jpg recebida em 09/12/2026; data manuscrita 09/10/2026 diverge. Registro provisório de 09/12 conforme sequência diária; confirmar com Eric. Registro de 09/10 preservado. Total manuscrito mantido. Compras classificadas provisoriamente como retiradas. Mercado Pago principal e outras classificações a conferir; sem ajuste artificial ou duplicação PDV/granel/entregas.",
+  "movimentos": [
+    {
+      "data": "09/12/2026",
+      "tipo": "Dinheiro",
+      "descricao": "Dinheiro",
+      "valor": 500,
+      "conferencia": "Transcrição visual; data e conciliação pendentes."
+    },
+    {
+      "data": "09/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 1",
+      "valor": 1257.5,
+      "conferencia": "Transcrição visual; data e conciliação pendentes."
+    },
+    {
+      "data": "09/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 2",
+      "valor": 498.5,
+      "conferencia": "Transcrição visual; data e conciliação pendentes."
+    },
+    {
+      "data": "09/12/2026",
+      "tipo": "Cielo",
+      "descricao": "Cielo",
+      "valor": 501.5,
+      "conferencia": "Transcrição visual; data e conciliação pendentes."
+    },
+    {
+      "data": "09/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Mercado Pago — leitura estimada",
+      "valor": 4585.98,
+      "conferencia": "Transcrição visual; data e conciliação pendentes."
+    },
+    {
+      "data": "09/12/2026",
+      "tipo": "Outros",
+      "descricao": "Café (classificação a conferir)",
+      "valor": 53,
+      "conferencia": "Transcrição visual; data e conciliação pendentes."
+    },
+    {
+      "data": "09/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 1",
+      "valor": 85,
+      "conferencia": "Transcrição visual; data e conciliação pendentes."
+    },
+    {
+      "data": "09/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 2",
+      "valor": 103,
+      "conferencia": "Transcrição visual; data e conciliação pendentes."
+    },
+    {
+      "data": "09/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 3",
+      "valor": 80,
+      "conferencia": "Transcrição visual; data e conciliação pendentes."
+    },
+    {
+      "data": "09/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 4",
+      "valor": 69,
+      "conferencia": "Transcrição visual; data e conciliação pendentes."
+    },
+    {
+      "data": "09/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 5",
+      "valor": 10,
+      "conferencia": "Transcrição visual; data e conciliação pendentes."
+    },
+    {
+      "data": "09/12/2026",
+      "tipo": "Outros",
+      "descricao": "Farelo",
+      "valor": 368,
+      "conferencia": "Transcrição visual; data e conciliação pendentes."
+    },
+    {
+      "data": "09/12/2026",
+      "tipo": "Retiradas",
+      "descricao": "Compra de coco (descrição a conferir)",
+      "valor": 20,
+      "conferencia": "Transcrição visual; data e conciliação pendentes."
+    },
+    {
+      "data": "09/12/2026",
+      "tipo": "Retiradas",
+      "descricao": "Compra de galinha",
+      "valor": 300,
+      "conferencia": "Transcrição visual; data e conciliação pendentes."
+    },
+    {
+      "data": "09/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Anotação adicional Mercado Pago (classificação a conferir)",
+      "valor": 26,
+      "conferencia": "Transcrição visual; data e conciliação pendentes."
+    },
+    {
+      "data": "09/12/2026",
+      "tipo": "Outros",
+      "descricao": "Anotação adicional — forma de pagamento a conferir",
+      "valor": 130,
+      "conferencia": "Transcrição visual; data e conciliação pendentes."
+    }
+  ],
+  "totalLancamentos": 8267.48,
+  "totalTodasAnotacoes": 8587.48,
+  "diferencaConferencia": -317.52
+}
