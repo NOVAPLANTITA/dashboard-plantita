@@ -1,18 +1,91 @@
 {
-  "atualizadoEm": "09/12/2026 — recuperação de comanda",
+  "atualizadoEm": "09/12/2026 — recuperação do detalhamento da fotografia",
   "dataComanda": "06/12/2026",
   "totalInformadoComanda": 7326,
   "totalProvisorioComanda": 7326,
-  "detalhamentoPendente": true,
+  "detalhamentoPendente": false,
   "conciliacaoPendente": true,
-  "observacao": "Total manuscrito informado na comanda 1000359788.jpg, recuperado do histórico de acompanhamento. Não representa conciliação dos meios de pagamento; não duplicar PDV, granel ou entregas.",
+  "observacao": "Total manuscrito informado na comanda 1000359788.jpg, recuperado do histórico de acompanhamento. Não representa conciliação dos meios de pagamento; não duplicar PDV, granel ou entregas. Lançamentos individuais transcritos visualmente; valores marcados como estimados, traços e classificação/sinal de despesas devem ser conferidos. Retiradas explicitamente anotadas separadas. Total manuscrito mantido, sem lançamento artificial de ajuste. PIX sem nomes pessoais.",
   "movimentos": [
     {
       "data": "06/12/2026",
-      "tipo": "Comanda",
-      "descricao": "Fechamento informado — comanda diária",
-      "valor": 7326,
-      "conferencia": "Total informado; detalhamento e conciliação pendentes."
+      "tipo": "Dinheiro",
+      "descricao": "Dinheiro",
+      "valor": 500,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "06/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 1",
+      "valor": 303,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "06/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 2",
+      "valor": 72,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "06/12/2026",
+      "tipo": "Cielo",
+      "descricao": "Cielo",
+      "valor": 1206.65,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "06/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Mercado Pago",
+      "valor": 4390,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "06/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 1",
+      "valor": 234,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "06/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 2",
+      "valor": 191,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "06/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 3",
+      "valor": 65,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "06/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 4",
+      "valor": 75,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "06/12/2026",
+      "tipo": "Outros",
+      "descricao": "Sacolas (classificação a conferir)",
+      "valor": 200,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "06/12/2026",
+      "tipo": "Outros",
+      "descricao": "Diária (classificação a conferir)",
+      "valor": 130,
+      "conferencia": "Transcrição visual; conciliação pendente."
     }
-  ]
+  ],
+  "totalLancamentos": 7366.65,
+  "totalTodasAnotacoes": 7366.65,
+  "diferencaConferencia": 40.65
 }
