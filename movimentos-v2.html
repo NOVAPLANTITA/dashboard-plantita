@@ -48,7 +48,7 @@ function render(){
  const salesDays=[...new Set([...monthSales.map(x=>x.data),...monthBases.map(b=>b.dataComanda)])];
  const dailyAvg=salesDays.length?monthTotal/salesDays.length:0;
  $('#in').textContent=registroSemFonte?'—':fmt(incoming);$('#out').textContent=registroSemFonte?'—':fmt(outgoing);$('#net').textContent=registroSemFonte?'—':fmt(incoming-outgoing);$('#monthTotal').textContent=fmt(monthTotal);$('#dailyAvg').textContent=fmt(dailyAvg);
- $('#types').innerHTML=registroSemFonte?'':order.map(t=>`<div class="type"><span>${t}</span><b>${fmt(rows.filter(x=>x.tipo===t).reduce((s,x)=>s+Number(x.valor||0),0))}</b></div>`).join('');
+ $('#types').innerHTML=registroSemFonte?'':order.map(t=>`<div class="type"><span>${t}</span><b>${(rows.some(x=>x.tipo===t&&x.valor===null)&&!rows.some(x=>x.tipo===t&&x.valor!==null)?'A conferir':fmt(rows.filter(x=>x.tipo===t).reduce((s,x)=>s+Number(x.valor||0),0)))}</b></div>`).join('');
  $('#body').innerHTML=rows.map(x=>`<tr><td><span class="badge">${escapeHtml(x.tipo)}</span></td><td>${escapeHtml(x.descricao||'—')}</td><td>${escapeHtml(x.conferencia||'—')}</td><td class="money">${x.tipo==='Retiradas'?'- ':''}${x.valor===null?'A conferir':fmt(x.valor)}</td></tr>`).join('');
  const conferencia=bases.find(b=>Array.isArray(b.movimentos)&&b.movimentos.some(x=>x.data===day)&&((typeof b.diferencaConferencia==='number'&&b.diferencaConferencia!==0)||b.detalhamentoPendente===true));
  const warnings=[];
@@ -61,7 +61,7 @@ function render(){
 async function carregar(){
  $('#reload').disabled=true;$('#date').disabled=true;$('#updated').textContent='Carregando os registros...';$('#empty').style.display='block';$('#empty').textContent='Carregando movimentos...';showWarning([]);
  const anterior=$('#date').value;
- const resultados=await Promise.allSettled(fontes.map(async u=>{const r=await fetch(u+'?v=20261209-comanda08&ts='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);const j=await r.json();if(!j||!Array.isArray(j.movimentos))throw new Error('formato inválido');return j}));
+ const resultados=await Promise.allSettled(fontes.map(async u=>{const r=await fetch(u+'?v=20261209-detalhes05a08&ts='+Date.now(),{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);const j=await r.json();if(!j||!Array.isArray(j.movimentos))throw new Error('formato inválido');return j}));
  bases=[];falhas=[];
  resultados.forEach((r,i)=>{if(r.status==='fulfilled')bases.push(r.value);else falhas.push(fontes[i]+' ('+(r.reason?.message||'falha')+')')});
  data=bases.flatMap(b=>b.movimentos).filter(x=>x&&typeof x.data==='string'&&typeof x.tipo==='string'&&Number.isFinite(Number(x.valor)));
