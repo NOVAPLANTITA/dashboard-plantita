@@ -1,0 +1,133 @@
+{
+  "atualizadoEm": "10/12/2026",
+  "dataComanda": "10/12/2026",
+  "totalInformadoComanda": 8675,
+  "totalProvisorioComanda": 8675,
+  "detalhamentoPendente": false,
+  "conciliacaoPendente": true,
+  "observacao": "Foto 1000362919.jpg, data manuscrita 10/12/2026. Total manuscrito preservado. Valores individuais de leitura ambígua explicitamente marcados como estimados; natureza e sinal de café, bomba e sacola a conferir. Verificar sobreposição de Pix Getnet. Sem ajuste artificial ou duplicação de PDV, granel ou entregas. Pix sem nomes pessoais.",
+  "movimentos": [
+    {
+      "data": "10/12/2026",
+      "tipo": "Dinheiro",
+      "descricao": "Dinheiro",
+      "valor": 1000,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "10/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 1",
+      "valor": 1162.5,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "10/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 2",
+      "valor": 880,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "10/12/2026",
+      "tipo": "Cielo",
+      "descricao": "Cielo",
+      "valor": 292,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "10/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Mercado Pago",
+      "valor": 3497.1,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "10/12/2026",
+      "tipo": "Outros",
+      "descricao": "Café — classificação a conferir",
+      "valor": 28.9,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "10/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 1 — leitura estimada",
+      "valor": 62,
+      "conferencia": "Leitura estimada; confirmar na comanda."
+    },
+    {
+      "data": "10/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 2",
+      "valor": 30,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "10/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 3 — leitura estimada",
+      "valor": 600,
+      "conferencia": "Leitura estimada; confirmar na comanda."
+    },
+    {
+      "data": "10/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 4",
+      "valor": 61,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "10/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 5",
+      "valor": 130,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "10/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 6 — leitura estimada",
+      "valor": 94.9,
+      "conferencia": "Leitura estimada; confirmar na comanda."
+    },
+    {
+      "data": "10/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 7 — leitura estimada",
+      "valor": 195,
+      "conferencia": "Leitura estimada; confirmar na comanda."
+    },
+    {
+      "data": "10/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 8 — valor rasurado, leitura estimada",
+      "valor": 189,
+      "conferencia": "Leitura estimada; confirmar na comanda."
+    },
+    {
+      "data": "10/12/2026",
+      "tipo": "Outros",
+      "descricao": "Bomba — leitura estimada, classificação a conferir",
+      "valor": 181,
+      "conferencia": "Leitura estimada; confirmar na comanda."
+    },
+    {
+      "data": "10/12/2026",
+      "tipo": "Outros",
+      "descricao": "Sacola branca — classificação a conferir",
+      "valor": 20,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "10/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix Getnet — verificar sobreposição",
+      "valor": 94,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    }
+  ],
+  "totalLancamentos": 8517.4,
+  "totalTodasAnotacoes": 8517.4,
+  "diferencaConferencia": -157.6
+}
