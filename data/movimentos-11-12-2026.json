@@ -1,0 +1,126 @@
+{
+  "atualizadoEm": "11/12/2026",
+  "dataComanda": "11/12/2026",
+  "totalInformadoComanda": 8560,
+  "totalProvisorioComanda": 8560,
+  "detalhamentoPendente": false,
+  "conciliacaoPendente": true,
+  "observacao": "Foto 1000363241.jpg enviada em 11/12/2026; campo de data em branco, data inferida do envio. Total manuscrito preservado. Pix 1 e 5 estimados; natureza e sinal de café e guincho e sobreposição de crédito/débito Mercado Pago a conferir. Sem nomes pessoais, sem ajuste artificial e sem duplicação de PDV, granel ou entregas.",
+  "movimentos": [
+    {
+      "data": "11/12/2026",
+      "tipo": "Dinheiro",
+      "descricao": "Dinheiro",
+      "valor": 1200,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "11/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 1",
+      "valor": 1073.9,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "11/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 2",
+      "valor": 340,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "11/12/2026",
+      "tipo": "Cielo",
+      "descricao": "Cielo",
+      "valor": 515,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "11/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Mercado Pago",
+      "valor": 4140.16,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "11/12/2026",
+      "tipo": "Outros",
+      "descricao": "Café — classificação a conferir",
+      "valor": 25,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "11/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 1 — leitura estimada",
+      "valor": 166,
+      "conferencia": "Leitura estimada; confirmar na comanda."
+    },
+    {
+      "data": "11/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 2",
+      "valor": 130,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "11/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 3",
+      "valor": 172,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "11/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 4",
+      "valor": 145,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "11/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 5 — leitura estimada",
+      "valor": 28,
+      "conferencia": "Leitura estimada; confirmar na comanda."
+    },
+    {
+      "data": "11/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 6",
+      "valor": 71,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "11/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 7",
+      "valor": 97,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "11/12/2026",
+      "tipo": "Outros",
+      "descricao": "Guincho — classificação a conferir",
+      "valor": 250,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "11/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Crédito Mercado Pago — verificar sobreposição",
+      "valor": 160,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "11/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Débito Mercado Pago — verificar sobreposição",
+      "valor": 49,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    }
+  ],
+  "totalLancamentos": 8562.06,
+  "totalTodasAnotacoes": 8562.06,
+  "diferencaConferencia": 2.06
+}
