@@ -1,0 +1,84 @@
+{
+  "atualizadoEm": "12/12/2026",
+  "dataComanda": "12/12/2026",
+  "totalInformadoComanda": 12193,
+  "totalProvisorioComanda": 12193,
+  "detalhamentoPendente": false,
+  "conciliacaoPendente": true,
+  "observacao": "Foto 1000363473.jpg, data manuscrita 12/12/2026. Total manuscrito preservado. Natureza/sinal de café e etiqueta balança a conferir; Pix 2 de leitura estimada. Sem nomes pessoais, ajuste artificial ou duplicação de PDV, granel ou entregas.",
+  "movimentos": [
+    {
+      "data": "12/12/2026",
+      "tipo": "Dinheiro",
+      "descricao": "Dinheiro",
+      "valor": 1200,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "12/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 1",
+      "valor": 2111.3,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "12/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 2",
+      "valor": 2128,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "12/12/2026",
+      "tipo": "Cielo",
+      "descricao": "Cielo",
+      "valor": 1099.8,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "12/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Mercado Pago",
+      "valor": 5274.6,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "12/12/2026",
+      "tipo": "Outros",
+      "descricao": "Café — classificação a conferir",
+      "valor": 39.9,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "12/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 1",
+      "valor": 30,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "12/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 2 — leitura estimada",
+      "valor": 171,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "12/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 3",
+      "valor": 105,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "12/12/2026",
+      "tipo": "Outros",
+      "descricao": "Etiqueta balança — classificação a conferir",
+      "valor": 36.75,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    }
+  ],
+  "totalLancamentos": 12196.35,
+  "totalTodasAnotacoes": 12196.35,
+  "diferencaConferencia": 3.35
+}
