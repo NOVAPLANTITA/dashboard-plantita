@@ -1,0 +1,70 @@
+{
+  "atualizadoEm": "13/12/2026",
+  "dataComanda": "13/12/2026",
+  "totalInformadoComanda": 8336,
+  "totalProvisorioComanda": 8336,
+  "detalhamentoPendente": false,
+  "conciliacaoPendente": true,
+  "observacao": "Foto 1000363603.jpg. Total manuscrito preservado; classificação do último pagamento e leitura dos valores a conferir. Sem nomes pessoais, ajuste artificial ou duplicação de PDV, granel ou entregas.",
+  "movimentos": [
+    {
+      "data": "13/12/2026",
+      "tipo": "Dinheiro",
+      "descricao": "Dinheiro",
+      "valor": 550,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "13/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 1",
+      "valor": 643.5,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "13/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 2",
+      "valor": 799.2,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "13/12/2026",
+      "tipo": "Cielo",
+      "descricao": "Cielo",
+      "valor": 680.8,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "13/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Mercado Pago",
+      "valor": 5196.55,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "13/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 1",
+      "valor": 178,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "13/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 2",
+      "valor": 170,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "13/12/2026",
+      "tipo": "Outros",
+      "descricao": "Pagamento — classificação a conferir",
+      "valor": 120,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    }
+  ],
+  "totalLancamentos": 8338.05,
+  "totalTodasAnotacoes": 8338.05,
+  "diferencaConferencia": 2.05
+}
