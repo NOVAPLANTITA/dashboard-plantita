@@ -1,0 +1,112 @@
+{
+  "atualizadoEm": "14/12/2026",
+  "dataComanda": "14/12/2026",
+  "totalInformadoComanda": 9204,
+  "totalProvisorioComanda": 9204,
+  "detalhamentoPendente": false,
+  "conciliacaoPendente": true,
+  "observacao": "Foto 1000363954.jpg. Total manuscrito preservado. Natureza/sinal de café, galos e sacola a conferir; leitura de Getnet 1 e sacola estimada. Sem nomes pessoais, ajuste artificial ou duplicação de PDV, granel ou entregas.",
+  "movimentos": [
+    {
+      "data": "14/12/2026",
+      "tipo": "Dinheiro",
+      "descricao": "Dinheiro",
+      "valor": 1600,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "14/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 1 — leitura estimada",
+      "valor": 1109.8,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "14/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 2",
+      "valor": 1912.08,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "14/12/2026",
+      "tipo": "Cielo",
+      "descricao": "Cielo",
+      "valor": 649.5,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "14/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Mercado Pago",
+      "valor": 3107.5,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "14/12/2026",
+      "tipo": "Outros",
+      "descricao": "Café — classificação a conferir",
+      "valor": 28.9,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "14/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 1",
+      "valor": 70,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "14/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 2",
+      "valor": 105,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "14/12/2026",
+      "tipo": "Outros",
+      "descricao": "Galos — classificação a conferir",
+      "valor": 180,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "14/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 3",
+      "valor": 83,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "14/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 4",
+      "valor": 75,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "14/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 5",
+      "valor": 140,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "14/12/2026",
+      "tipo": "Outros",
+      "descricao": "Sacola pequena — classificação a conferir; leitura estimada",
+      "valor": 68.78,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "14/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Débito Mercado Pago",
+      "valor": 78,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    }
+  ],
+  "totalLancamentos": 9207.56,
+  "totalTodasAnotacoes": 9207.56,
+  "diferencaConferencia": 3.56
+}
