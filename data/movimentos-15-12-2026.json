@@ -1,0 +1,112 @@
+{
+  "atualizadoEm": "15/12/2026",
+  "dataComanda": "15/12/2026",
+  "totalInformadoComanda": 10328,
+  "totalProvisorioComanda": 10328,
+  "detalhamentoPendente": false,
+  "conciliacaoPendente": true,
+  "observacao": "Foto 1000364106.jpg. Total manuscrito final (rasura) interpretado como R$ 10.328,00. PIX 1, PIX 3 e coelho: leitura estimada; café, coelho e bomba: natureza/sinal a conferir. Sem nomes pessoais ou duplicação de PDV, granel ou entregas.",
+  "movimentos": [
+    {
+      "data": "15/12/2026",
+      "tipo": "Dinheiro",
+      "descricao": "Dinheiro",
+      "valor": 550,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "15/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 1",
+      "valor": 1053.08,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "15/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 2",
+      "valor": 906,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "15/12/2026",
+      "tipo": "Cielo",
+      "descricao": "Cielo",
+      "valor": 1048.4,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "15/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Mercado Pago",
+      "valor": 5559.1,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "15/12/2026",
+      "tipo": "Outros",
+      "descricao": "Café — natureza/sinal a conferir",
+      "valor": 31.9,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "15/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 1 — leitura estimada",
+      "valor": 30,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "15/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 2",
+      "valor": 50,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "15/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 3 — leitura estimada",
+      "valor": 180,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "15/12/2026",
+      "tipo": "Outros",
+      "descricao": "Coelho — leitura e natureza a conferir",
+      "valor": 332,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "15/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 4",
+      "valor": 267,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "15/12/2026",
+      "tipo": "Outros",
+      "descricao": "Bomba — natureza/sinal a conferir",
+      "valor": 360,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "15/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Débito Mercado Pago 1",
+      "valor": 110,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "15/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Débito Mercado Pago 2",
+      "valor": 45,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    }
+  ],
+  "totalLancamentos": 10522.48,
+  "totalTodasAnotacoes": 10522.48,
+  "diferencaConferencia": 194.48
+}
