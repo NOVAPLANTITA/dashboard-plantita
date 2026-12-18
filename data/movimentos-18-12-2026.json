@@ -1,0 +1,98 @@
+{
+  "atualizadoEm": "18/12/2026",
+  "dataComanda": "18/12/2026",
+  "totalInformadoComanda": 7000,
+  "totalProvisorioComanda": 7000,
+  "detalhamentoPendente": false,
+  "conciliacaoPendente": true,
+  "observacao": "Foto 1000364867.jpg. Total manuscrito R$ 7.000,00; leitura visual estimada de alguns valores. Café com natureza/sinal a conferir; débito Getnet anotado separadamente, eventual sobreposição a verificar. Sem nomes pessoais ou duplicação de PDV, granel ou entregas.",
+  "movimentos": [
+    {
+      "data": "18/12/2026",
+      "tipo": "Dinheiro",
+      "descricao": "Dinheiro",
+      "valor": 1800,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "18/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 1",
+      "valor": 691,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "18/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 2 — leitura estimada",
+      "valor": 286,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "18/12/2026",
+      "tipo": "Cielo",
+      "descricao": "Cielo",
+      "valor": 54,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "18/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Mercado Pago — leitura estimada",
+      "valor": 3187.08,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "18/12/2026",
+      "tipo": "Outros",
+      "descricao": "Café — natureza/sinal a conferir",
+      "valor": 31.9,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "18/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 1 — leitura estimada",
+      "valor": 126,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "18/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 2",
+      "valor": 15,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "18/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 3",
+      "valor": 290,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "18/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 4",
+      "valor": 321,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "18/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 5 — leitura estimada",
+      "valor": 180,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "18/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Débito Getnet — sobreposição a conferir",
+      "valor": 20,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    }
+  ],
+  "totalLancamentos": 7001.98,
+  "totalTodasAnotacoes": 7001.98,
+  "diferencaConferencia": 1.98
+}
