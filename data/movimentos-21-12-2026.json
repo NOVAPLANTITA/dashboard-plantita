@@ -1,0 +1,141 @@
+{
+  "atualizadoEm": "21/12/2026",
+  "dataComanda": "21/12/2026",
+  "totalInformadoComanda": 11506,
+  "totalProvisorioComanda": 11506,
+  "detalhamentoPendente": false,
+  "conciliacaoPendente": true,
+  "observacao": "Foto 1000365499.jpg. Total manuscrito final R$ 11.506,00 (valor anterior riscado); soma visual das anotações R$ 11604,71, diferença R$ 98,71. Alguns Pix com leitura estimada. Café e bomba anotados sem confirmação de natureza/sinal; diária e retirada para depósito classificadas em Retiradas. Mantido o total manuscrito sem ajuste artificial; sem nomes pessoais; não duplicar PDV, granel ou entregas.",
+  "movimentos": [
+    {
+      "data": "21/12/2026",
+      "tipo": "Dinheiro",
+      "descricao": "Dinheiro",
+      "valor": 150,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "21/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 1",
+      "valor": 1036,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "21/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 2",
+      "valor": 1882,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "21/12/2026",
+      "tipo": "Cielo",
+      "descricao": "Cielo",
+      "valor": 1665.08,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "21/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Mercado Pago",
+      "valor": 4028.12,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "21/12/2026",
+      "tipo": "Outros",
+      "descricao": "Café — compra anotada; sinal a conferir",
+      "valor": 38.51,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "21/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 1 — leitura estimada",
+      "valor": 145,
+      "conferencia": "Leitura visual estimada; confirmar na comanda."
+    },
+    {
+      "data": "21/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 2",
+      "valor": 222,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "21/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 3",
+      "valor": 91,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "21/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 4",
+      "valor": 300,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "21/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 5 — leitura estimada",
+      "valor": 13,
+      "conferencia": "Leitura visual estimada; confirmar na comanda."
+    },
+    {
+      "data": "21/12/2026",
+      "tipo": "Outros",
+      "descricao": "Bomba — natureza/sinal a conferir",
+      "valor": 400,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "21/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 6 — leitura estimada",
+      "valor": 50,
+      "conferencia": "Leitura visual estimada; confirmar na comanda."
+    },
+    {
+      "data": "21/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 7 — leitura estimada",
+      "valor": 303,
+      "conferencia": "Leitura visual estimada; confirmar na comanda."
+    },
+    {
+      "data": "21/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 8",
+      "valor": 360,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "21/12/2026",
+      "tipo": "Retiradas",
+      "descricao": "Diária de colaborador",
+      "valor": 130,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "21/12/2026",
+      "tipo": "Retiradas",
+      "descricao": "Retirada para depósito",
+      "valor": 600,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "21/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 9",
+      "valor": 191,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    }
+  ],
+  "totalLancamentos": 10874.71,
+  "totalTodasAnotacoes": 11604.71,
+  "diferencaConferencia": -631.29,
+  "diferencaTodasAnotacoes": 98.71
+}
