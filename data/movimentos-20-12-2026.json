@@ -1,0 +1,57 @@
+{
+  "atualizadoEm": "21/12/2026",
+  "dataComanda": "20/12/2026",
+  "totalInformadoComanda": 7329.63,
+  "totalProvisorioComanda": 7329.63,
+  "detalhamentoPendente": false,
+  "conciliacaoPendente": true,
+  "observacao": "Foto 1000365495.jpg, comanda datada de 20/12/2026. Total manuscrito R$ 7.329,63; soma visual de todas as linhas positivas estimada em R$ 7.330,23 (diferença R$ 0,60). Getnet 2, Cielo e Mercado Pago: leitura estimada; conferir centavos. Sacolas R$ 420,00: natureza/sinal a confirmar, não classificar automaticamente como receita. Nenhum Pix separado identificado. Mantido o total manuscrito sem ajuste artificial; não duplicar PDV, granel ou entregas.",
+  "movimentos": [
+    {
+      "data": "20/12/2026",
+      "tipo": "Dinheiro",
+      "descricao": "Dinheiro",
+      "valor": 450,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "20/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 1",
+      "valor": 753,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "20/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 2 — leitura estimada",
+      "valor": 883.6,
+      "conferencia": "Leitura visual estimada; confirmar na comanda."
+    },
+    {
+      "data": "20/12/2026",
+      "tipo": "Cielo",
+      "descricao": "Cielo",
+      "valor": 1138.5,
+      "conferencia": "Leitura visual estimada; confirmar na comanda."
+    },
+    {
+      "data": "20/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Mercado Pago",
+      "valor": 3685.13,
+      "conferencia": "Leitura visual estimada; confirmar na comanda."
+    },
+    {
+      "data": "20/12/2026",
+      "tipo": "Outros",
+      "descricao": "Sacolas (classificação/sinal a conferir)",
+      "valor": 420,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    }
+  ],
+  "totalLancamentos": 7330.23,
+  "totalTodasAnotacoes": 7330.23,
+  "diferencaConferencia": 0.6,
+  "diferencaTodasAnotacoes": 0.6
+}
