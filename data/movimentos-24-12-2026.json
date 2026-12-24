@@ -1,0 +1,106 @@
+{
+  "atualizadoEm": "24/12/2026",
+  "dataComanda": "24/12/2026",
+  "totalInformadoComanda": 6326.77,
+  "totalProvisorioComanda": 6326.77,
+  "detalhamentoPendente": false,
+  "conciliacaoPendente": true,
+  "observacao": "Foto 1000367007.jpg. Total manuscrito R$ 6.326,77 preservado. Soma das linhas transcritas visualmente R$ 6.327,17, diferença R$ 0,40. Detalhamento sujeito a conferência; café anotado sem confirmação da natureza/sinal. Sem ajuste artificial, sem nomes pessoais e sem duplicar PDV, granel ou entregas.",
+  "movimentos": [
+    {
+      "data": "24/12/2026",
+      "tipo": "Dinheiro",
+      "descricao": "Dinheiro",
+      "valor": 1300,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "24/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 1",
+      "valor": 293.6,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "24/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 2",
+      "valor": 1321,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "24/12/2026",
+      "tipo": "Cielo",
+      "descricao": "Cielo",
+      "valor": 168,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "24/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Mercado Pago",
+      "valor": 1918.4,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "24/12/2026",
+      "tipo": "Outros",
+      "descricao": "Café — compra anotada; sinal a conferir",
+      "valor": 30.37,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "24/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 1 — leitura visual a conferir",
+      "valor": 203.8,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "24/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 2 — leitura visual a conferir",
+      "valor": 505,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "24/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 3",
+      "valor": 60,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "24/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 4 — leitura visual a conferir",
+      "valor": 150,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "24/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 5",
+      "valor": 95,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "24/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 6",
+      "valor": 178,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "24/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 7",
+      "valor": 104,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    }
+  ],
+  "totalLancamentos": 6327.17,
+  "totalTodasAnotacoes": 6327.17,
+  "diferencaConferencia": 0.4,
+  "diferencaTodasAnotacoes": 0.4
+}
