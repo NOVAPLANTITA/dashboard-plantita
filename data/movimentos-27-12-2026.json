@@ -1,0 +1,71 @@
+{
+  "atualizadoEm": "27/12/2026",
+  "dataComanda": "27/12/2026",
+  "totalInformadoComanda": 5337.17,
+  "totalProvisorioComanda": 5337.17,
+  "detalhamentoPendente": false,
+  "conciliacaoPendente": true,
+  "observacao": "Foto 1000367593.jpg, datada de 27/12/2026. Total manuscrito R$ 5.337,17 preservado. Soma visual estimada das anotações R$ 5.338,17, diferença de R$ 1,00. Leituras das maquininhas sujeitas a confirmação; café e sacolas anotados, natureza/sinal a conferir. Sem ajuste artificial, sem nomes pessoais e sem duplicar PDV, granel ou entregas.",
+  "movimentos": [
+    {
+      "data": "27/12/2026",
+      "tipo": "Dinheiro",
+      "descricao": "Dinheiro",
+      "valor": 450,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "27/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 1 — leitura estimada",
+      "valor": 293.1,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "27/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 2 — leitura estimada",
+      "valor": 665.6,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "27/12/2026",
+      "tipo": "Cielo",
+      "descricao": "Cielo — leitura estimada",
+      "valor": 835,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "27/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Mercado Pago — leitura estimada",
+      "valor": 2755.47,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "27/12/2026",
+      "tipo": "Outros",
+      "descricao": "Café — compra anotada; sinal a conferir",
+      "valor": 12,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "27/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 1",
+      "valor": 127,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "27/12/2026",
+      "tipo": "Outros",
+      "descricao": "Sacolas — natureza/sinal a conferir",
+      "valor": 200,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    }
+  ],
+  "totalLancamentos": 5338.17,
+  "totalTodasAnotacoes": 5338.17,
+  "diferencaConferencia": 1,
+  "diferencaTodasAnotacoes": 1
+}
