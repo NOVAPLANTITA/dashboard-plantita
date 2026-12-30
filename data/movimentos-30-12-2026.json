@@ -1,0 +1,99 @@
+{
+  "atualizadoEm": "30/12/2026",
+  "dataComanda": "30/12/2026",
+  "totalInformadoComanda": 10034.98,
+  "totalProvisorioComanda": 10034.98,
+  "detalhamentoPendente": false,
+  "conciliacaoPendente": true,
+  "observacao": "Foto 1000368342.jpg, datada de 30/12/2026. Total manuscrito interpretado provisoriamente como R$ 10.034,98; confirmar leitura do último algarismo inteiro. Valores por forma de pagamento estimados, com uma linha Pix sem valor legível; confirmar especialmente Mercado Pago, a linha de R$ 390,00 (pode ser R$ 590,00), e a natureza/sinal do café. Soma das linhas positivas não equivale necessariamente a vendas. Sem ajuste artificial, sem nomes pessoais e sem duplicar PDV, granel ou entregas.",
+  "movimentos": [
+    {
+      "data": "30/12/2026",
+      "tipo": "Dinheiro",
+      "descricao": "Dinheiro",
+      "valor": 1100,
+      "conferencia": "Transcrição visual."
+    },
+    {
+      "data": "30/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 1 — leitura estimada",
+      "valor": 1383.5,
+      "conferencia": "Confirmar leitura manuscrita."
+    },
+    {
+      "data": "30/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 2",
+      "valor": 751,
+      "conferencia": "Transcrição visual."
+    },
+    {
+      "data": "30/12/2026",
+      "tipo": "Cielo",
+      "descricao": "Cielo — leitura estimada",
+      "valor": 1299,
+      "conferencia": "Confirmar leitura manuscrita."
+    },
+    {
+      "data": "30/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Mercado Pago — leitura estimada",
+      "valor": 4238.94,
+      "conferencia": "Valor estimado; confirmar especialmente os centavos."
+    },
+    {
+      "data": "30/12/2026",
+      "tipo": "Outros",
+      "descricao": "Café — compra anotada; natureza/sinal a conferir",
+      "valor": 15.99,
+      "conferencia": "Leitura estimada; não é receita de venda comprovada."
+    },
+    {
+      "data": "30/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 1",
+      "valor": 200,
+      "conferencia": "Transcrição visual."
+    },
+    {
+      "data": "30/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 2 — sem valor legível",
+      "valor": null,
+      "conferencia": "Não há valor associado claramente na foto; confirmar se a anotação seguinte pertence a este Pix."
+    },
+    {
+      "data": "30/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 3 — leitura estimada",
+      "valor": 390,
+      "conferencia": "Confirmar se o valor manuscrito é R$ 390,00 ou R$ 590,00 e a vinculação ao Pix."
+    },
+    {
+      "data": "30/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 4",
+      "valor": 90,
+      "conferencia": "Transcrição visual."
+    },
+    {
+      "data": "30/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 5 — leitura estimada",
+      "valor": 269,
+      "conferencia": "Confirmar leitura manuscrita."
+    },
+    {
+      "data": "30/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 6",
+      "valor": 300,
+      "conferencia": "Transcrição visual."
+    }
+  ],
+  "totalLancamentos": 10037.43,
+  "totalTodasAnotacoes": 10037.43,
+  "diferencaConferencia": 2.45,
+  "diferencaTodasAnotacoes": 2.45
+}
