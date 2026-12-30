@@ -1,0 +1,85 @@
+{
+  "atualizadoEm": "30/12/2026",
+  "dataComanda": "29/12/2026",
+  "totalInformadoComanda": 8846.27,
+  "totalProvisorioComanda": 8846.27,
+  "detalhamentoPendente": false,
+  "conciliacaoPendente": true,
+  "observacao": "Foto 1000368270.jpg, datada de 29/12/2026. Total manuscrito R$ 8.846,27 preservado. Soma visual estimada de todas as anotações como positivas R$ 8.846,87 (diferença R$ 0,60), incluindo R$ 650,00 de retirada de caixa para depósito. Leituras estimadas de dinheiro, Getnet 2, Mercado Pago, café e Pix; confirmar especialmente o primeiro Pix. Café R$ 28,17 anotado como compra, natureza/sinal a conferir; depósito não é venda adicional. Sem ajuste artificial, sem nomes pessoais e sem duplicar PDV, granel ou entregas.",
+  "movimentos": [
+    {
+      "data": "29/12/2026",
+      "tipo": "Dinheiro",
+      "descricao": "Dinheiro — leitura estimada",
+      "valor": 800.6,
+      "conferencia": "Leitura visual estimada; confirmar na comanda."
+    },
+    {
+      "data": "29/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 1",
+      "valor": 1270,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "29/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 2 — leitura estimada",
+      "valor": 1338.1,
+      "conferencia": "Leitura visual estimada; confirmar na comanda."
+    },
+    {
+      "data": "29/12/2026",
+      "tipo": "Cielo",
+      "descricao": "Cielo",
+      "valor": 317,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "29/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Mercado Pago — leitura estimada",
+      "valor": 4201,
+      "conferencia": "Leitura visual estimada; confirmar na comanda."
+    },
+    {
+      "data": "29/12/2026",
+      "tipo": "Outros",
+      "descricao": "Café — compra anotada; sinal a conferir",
+      "valor": 28.17,
+      "conferencia": "Leitura visual estimada; confirmar na comanda."
+    },
+    {
+      "data": "29/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 1 — leitura estimada",
+      "valor": 140,
+      "conferencia": "Leitura visual estimada; confirmar na comanda."
+    },
+    {
+      "data": "29/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 2 — leitura estimada",
+      "valor": 67,
+      "conferencia": "Leitura visual estimada; confirmar na comanda."
+    },
+    {
+      "data": "29/12/2026",
+      "tipo": "Retiradas",
+      "descricao": "Retirada de caixa para depósito",
+      "valor": 650,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "29/12/2026",
+      "tipo": "PIX",
+      "descricao": "Pix 3 — leitura estimada",
+      "valor": 35,
+      "conferencia": "Leitura visual estimada; confirmar na comanda."
+    }
+  ],
+  "totalLancamentos": 8196.87,
+  "totalTodasAnotacoes": 8846.87,
+  "diferencaConferencia": -649.4,
+  "diferencaTodasAnotacoes": 0.6
+}
