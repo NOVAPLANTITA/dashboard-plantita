@@ -1,0 +1,71 @@
+{
+  "atualizadoEm": "31/12/2026",
+  "dataComanda": "31/12/2026",
+  "totalInformadoComanda": 8008,
+  "totalProvisorioComanda": 8008,
+  "detalhamentoPendente": false,
+  "conciliacaoPendente": true,
+  "observacao": "Foto 1000368468.jpg, datada de 31/12/2026. Total manuscrito interpretado como R$ 8.008,00, preservado provisoriamente. Soma visual de todas as anotações como positivas R$ 8.010,65, diferença R$ 2,65. Retirada para depósito R$ 600,00, não é venda adicional; café R$ 39,70 e etiqueta balança R$ 36,75 são compras anotadas, natureza/sinal a conferir. Nenhum Pix discriminado. Sem ajuste artificial, sem nomes pessoais e sem duplicar PDV, granel ou entregas.",
+  "movimentos": [
+    {
+      "data": "31/12/2026",
+      "tipo": "Dinheiro",
+      "descricao": "Dinheiro",
+      "valor": 900,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "31/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 1",
+      "valor": 2316,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "31/12/2026",
+      "tipo": "Getnet",
+      "descricao": "Getnet 2",
+      "valor": 366.3,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "31/12/2026",
+      "tipo": "Cielo",
+      "descricao": "Cielo",
+      "valor": 401.6,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "31/12/2026",
+      "tipo": "Mercado Pago",
+      "descricao": "Mercado Pago — leitura estimada",
+      "valor": 3350.3,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "31/12/2026",
+      "tipo": "Outros",
+      "descricao": "Café — compra anotada; natureza/sinal a conferir",
+      "valor": 39.7,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "31/12/2026",
+      "tipo": "Retiradas",
+      "descricao": "Retirada de caixa para depósito",
+      "valor": 600,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    },
+    {
+      "data": "31/12/2026",
+      "tipo": "Outros",
+      "descricao": "Etiqueta balança — compra anotada; natureza/sinal a conferir",
+      "valor": 36.75,
+      "conferencia": "Transcrição visual; conciliação pendente."
+    }
+  ],
+  "totalLancamentos": 7410.65,
+  "totalTodasAnotacoes": 8010.65,
+  "diferencaConferencia": -597.35,
+  "diferencaTodasAnotacoes": 2.65
+}
